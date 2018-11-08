@@ -1,1 +1,1 @@
-Welcome to the Hermes wiki!
+Welcome to the Hermes wiki! Click the links on the side for the different tutorials.

@@ -7,7 +7,7 @@ Hermes is programmed using **node.js** and uses **Redis** as a database, so you 
 Download node [from the official website](https://nodejs.org) and install it. The version we have used is 10.x LTS, so it is recommended you use this version. 
 
 ### Redis
-There is no official build of Redis for Windows, but there are a few unofficial Windows ports. Therefore, Windows should be used mainly for testing and not for running the actual server. You can find the port [here](https://github.com/MicrosoftArchive/redis/releases).
+There is no official build of Redis for Windows, but there are some unofficial ports for Windows. Therefore, Windows should be used mainly for testing and not for running the actual server. You can find the port [here](https://github.com/MicrosoftArchive/redis/releases).
 
 ### Git
 You can download Git For Windows from [here](https://git-scm.com/download/win).

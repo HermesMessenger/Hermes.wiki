@@ -1,6 +1,8 @@
-**You need a Hermes server already running in order to follow these instructions! Follow [this guide](https://github.com/HermesMessenger/Hermes/wiki/Running-your-own-server) to host your own server.**
+## DISCLAIMERS
 
-**These instructions are written for Debian-based Linux distributions (Debian, Ubuntu, Raspbian...). You may need to change some of the commands for them to work in other Linux distros, and Windows is unsupported and will most likely not work.**
+* **You need a Hermes server already running in order to follow these instructions! Follow [this guide](https://github.com/HermesMessenger/Hermes/wiki/Running-your-own-server) to host your own server.**
+
+* **These instructions are written for Debian-based Linux distributions (Debian, Ubuntu, Raspbian...). You may need to change some of the commands for them to work in other Linux distros, and Windows is unsupported and will most likely not work.**
 
 ## INSTALLING NGINX
 

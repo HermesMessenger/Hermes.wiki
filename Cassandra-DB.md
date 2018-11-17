@@ -1,13 +1,11 @@
-Install Cassandra --> 
+Install Cassandra 3.11.3 --> 
 
-```
+```bash
+sudo apt update && sudo apt upgrade
 
-echo "deb http://www.apache.org/dist/cassandra/debian 311x main" | sudo tee -a /etc/apt/sources.list.d/cassandra.sources.list
+wget http://dl.bintray.com/apache/cassandra/pool/main/c/cassandra/cassandra_3.11.3_all.deb
+wget http://dl.bintray.com/apache/cassandra/pool/main/c/cassandra/cassandra-tools_3.11.3_all.deb
 
-curl https://www.apache.org/dist/cassandra/KEYS | sudo apt-key add -
-
-sudo apt update
-
-sudo apt install cassandra
+sudo apt install --fix-missing ./cassandra_3.11.3_all.deb ./cassandra-tools_3.11.3_all.deb
 
 ```

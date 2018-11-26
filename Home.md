@@ -1,1 +1,1 @@
-Welcome to the Hermes wiki! Click the links on the side for the different tutorials. You should follow them in order. 
+Welcome to the Hermes wiki! Click the links on the side for the different tutorials. However, you should follow them **in order** since each step depends on the one before. 
